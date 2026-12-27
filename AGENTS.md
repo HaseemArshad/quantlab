@@ -17,7 +17,7 @@
 ## Workflow and progress
 - Check git status before editing. Work on one scoped milestone and keep the existing full project roadmap intact. Separate proposed designs from working code.
 - Update PROGRESS.md **with every meaningful implementation commit or completed step**, noting the milestone, validated change, tests and next task; update deliverable acceptance checklists only on verification. Avoid adding progress noise for formatting-only changes.
-- Prefer small, reviewable, logically complete commits. Never invent test results, latency numbers, throughput, savings, feature completion or benchmark claims. Get approval before material architecture/API/accounting/numerical/security changes.
+- Prefer small, reviewable, logically complete commits. Never invent test results, latency numbers, throughput, savings, feature completion or benchmark claims. Get approval before material architecture/API/accounting/numerical/security changes. Whenever working on a deliverable or task section use a new branch. Then make PRs and merge them into the /main branch. Right now we will just use feature branches and /main.
 - Public GitHub: **never** commit credentials, .env, real personal financial records, proprietary third-party assets, sensitive employer code/data or private PostgreSQL backups. Review staged changes for secrets. No push/deploy unless authorized.
 - Work on two Windows clones with Community-compatible IntelliJ tooling (Ultimate optional), Java 21/Maven Wrapper, PowerShell-first instructions, pinned project dependencies and repo-relative paths. Git syncs commits, not running databases or uncommitted changes.
 
