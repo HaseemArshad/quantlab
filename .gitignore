@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+# build and IDE
+.idea/
+*.iml
+target/
+build/
+out/
+node_modules/
+dist/
+coverage/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# local/private data
+private-data/
+data/private/
+data/raw/
+data/downloads/
+backups/
+*.dump
+*.backup
+*.sqlite
+*.sqlite3
+# operating system
+.DS_Store
+Thumbs.db
+*.log
