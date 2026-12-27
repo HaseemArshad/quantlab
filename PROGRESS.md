@@ -8,7 +8,7 @@
 - [x] README and full master specification committed.
 
 ## Pending
-- [ ] Commit documentation and milestone foundation.
+- [x] Master spec, AGENTS.md, Git safety/formatting, Windows setup guide and foundation milestone committed.
 - [ ] Clone onto Windows desktop and Windows laptop.
 - [ ] Verify installed tool versions and IntelliJ Community-compatible import.
 - [ ] Implement Q00 in Codex after reviewing scope.
